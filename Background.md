@@ -1,0 +1,2 @@
+# The Completionist
+The completionist is a tool that is mainly used for people who love playing single player video games and are scared of missing out on any of the experiences that a game may have to offer. Whether it be large collect a thons like the Assassins Creed series or the amount of skill it takes to gather all the strawberries in celeste the Completionist will let you know whether or not you have completed all there is to do in a video game.
