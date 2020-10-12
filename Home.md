@@ -1,1 +1,1 @@
-Welcome to the Completionist wiki!
+Welcome to the WaitForSale wiki!
