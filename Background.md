@@ -1,2 +1,2 @@
-# The Completionist
+# WaitForSale
 WaitForSale will be a site used to evaluate the overall value of a game. The value of the game will be determined by taking the rating of the game and dividing it by the dollar amount the game is being sold for! Game value ratings will fluctuate with price as time goes by as well as ratings for a game. Users will be able to filter games by number of ratings as well as look at the individual ratings and stats for a single game.
