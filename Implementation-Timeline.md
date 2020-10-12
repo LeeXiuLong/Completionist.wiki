@@ -21,3 +21,4 @@
 
 ## Day 5
 * Make a filter method that will filter games by number of reviews and maybe other specifications if needed.
+* Make the graph for sale value and price.
