@@ -1,10 +1,9 @@
 # Functionality & MVP
 The Completionist Project will do the following:
 
-* Show a player the percentage of achievements they have a achieved for a single game.
-* Show a player the missing achievements they have for a single game
-* Show a player the accomplished achievements they have for a single game.
-* Show a player a list of the games they own along with the percent the game has been completed.
+* Show a user the best games by "Value"
+* Show a user the value of an individual game as well as the games individual stats.
+* Allow the user to filter the site by numbers of reviews.
 
 ***
 The Project will also include:
