@@ -1,10 +1,10 @@
 # Functionality & MVP
-The Completionist Project will do the following:
+The Wait for Sale Project will do the following:
 
-* Show a user the best games by "Value"
-* Show a user the value of an individual game as well as the games individual stats.
-* Allow the user to filter the site by numbers of reviews.
-* A graph with a history of a games value, price and rating.
+* The basic Bar Graph renders onto the screen and users can hover over different points of data, and see price and overall rating.
+* Render and do calculations for the 3 different graphs
+* Filter Graphs based on different genres of game as well as game price.
+* Be able to switch between dots and game images for the Rating/$ graph on all filters.
 
 ***
 The Project will also include:
